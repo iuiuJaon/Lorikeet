@@ -1,0 +1,10 @@
+{"id":"stitch/sample","task":"stitch","top":"inputs/top.png","bottom":"inputs/bottom.png","mask_top":"inputs/mask_top.png","mask_bottom":"inputs/mask_bottom.png","baseline":0.15}
+{"id":"depth/sample","task":"depth_erp","image":"inputs/panorama.png","seed":42,"depth_ensemble":true}
+{"id":"normal/sample","task":"normal_erp","image":"inputs/panorama.png"}
+{"id":"instance/sample","task":"instance_erp","image":"inputs/panorama.png"}
+{"id":"sr/sample","task":"sr_erp","image":"inputs/panorama.png","sr_input":"sharp"}
+{"id":"caption/sample","task":"caption_erp","image":"inputs/panorama.png","caption_views":"six"}
+{"id":"inpainting/sample","task":"inpainting","image":"inputs/masked_panorama.png","prompt":"Fill the missing area with a continuation of the room."}
+{"id":"outpainting/sample","task":"outpainting","image":"inputs/masked_panorama.png","prompt":"Extend the panorama to show the rest of the room."}
+{"id":"addition/sample","task":"addition","image":"inputs/panorama.png","prompt":"Add a small red chair beside the table."}
+{"id":"erasure/sample","task":"erasure","image":"inputs/panorama.png","prompt":"Remove the red chair beside the table."}

@@ -1,0 +1,24 @@
+{
+  "backbones": {
+    "llm": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    "radio": {
+      "model": "nvidia/C-RADIOv3-H",
+      "revision": "d7fd0e2b0a1761f1af150582e06c41e9a99b0bf8"
+    },
+    "flux": {
+      "model": "black-forest-labs/FLUX.2-klein-base-9B",
+      "revision": null
+    }
+  },
+  "connector": {
+    "hidden_size": 1024,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 6,
+    "num_attention_heads": 16
+  },
+  "attention_implementation": "sdpa",
+  "dtype": "bfloat16"
+}
