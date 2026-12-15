@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lorikeet-v1-inference"
+version = "1.0.0"
+description = "LorikeetV1 inference for panoramic vision and editing"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = {file = "LICENSE"}
+dependencies = [
+  "torch>=2.5,<2.7", "torchvision>=0.20,<0.22",
+  "transformers>=4.49,<5", "diffusers==0.38.0", "timm==0.9.12",
+  "einops>=0.8,<1", "numpy>=1.26,<2", "opencv-python-headless>=4.11,<4.12",
+  "scikit-image>=0.25,<0.26", "accelerate>=1.6,<2",
+  "safetensors>=0.5.3,<1", "huggingface-hub>=0.34.0,<1"
+]
+
+[project.optional-dependencies]
+flash = ["flash-attn==2.7.4.post1"]
+
+[project.scripts]
+lorikeet-infer = "lorikeet.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lorikeet*"]
+
+[tool.setuptools.package-data]
+lorikeet = ["configs/inference.json"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "licenses/Apache-2.0.txt", "NOTICE.md"]

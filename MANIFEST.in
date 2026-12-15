@@ -1,0 +1,31 @@
+include README.md LICENSE NOTICE.md requirements.txt infer.py .gitignore
+recursive-include lorikeet *.py
+include lorikeet/configs/inference.json
+include tools/export_inference_checkpoint.py
+include examples/requests.jsonl
+include tests/test_inference.py
+include licenses/Apache-2.0.txt
+global-exclude *.pyc *.pyo *.pt *.pth *.bin *.safetensors *.ckpt *.onnx
+global-exclude *.npz *.npy *.engine *.log *.tmp *.ipynb *.pem *.key *.p12 *.pfx .env .env.*
+prune .git
+prune .vscode
+prune .idea
+prune .ssh
+prune .aws
+prune .codex
+prune .cache
+prune .venv
+prune venv
+prune weights
+prune checkpoints
+prune models
+prune outputs
+prune logs
+prune data
+prune work_dirs
+prune diagnostics
+prune runs
+prune wandb
+prune artifacts
+prune build
+prune dist

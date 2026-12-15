@@ -1,0 +1,12 @@
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.49.0
+diffusers==0.38.0
+timm==0.9.12
+einops==0.8.1
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+scikit-image==0.25.2
+accelerate==1.6.0
+safetensors>=0.5.3,<1
+huggingface-hub>=0.34.0,<1
