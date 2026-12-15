@@ -1,4 +1,5 @@
-# Lorikeet
+# Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
+!(intro.png)
 
 Inference code for Lorikeet, covering all 14 panoramic task branches.
 The source preserves the Stage II model architecture, task prompts, input
