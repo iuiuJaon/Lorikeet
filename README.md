@@ -1,6 +1,6 @@
-# LorikeetV1 Inference
+# Lorikeet
 
-Inference code for LorikeetV1, covering all 14 panoramic task branches.
+Inference code for Lorikeet, covering all 14 panoramic task branches.
 The source preserves the Stage II model architecture, task prompts, input
 preprocessing, and output decoding used by the final inference pipeline.
 
@@ -34,14 +34,14 @@ also needs substantial host RAM during loading.
 
 ## Model files
 
-Obtain these external backbones and a trained LorikeetV1 Stage II checkpoint:
+Obtain these external backbones and a trained Lorikeet Stage II checkpoint:
 
 | Component | Model |
 | --- | --- |
 | Language model | `Qwen/Qwen2.5-1.5B-Instruct` |
 | Visual encoder | `nvidia/C-RADIOv3-H` |
 | Transformer and VAE | `black-forest-labs/FLUX.2-klein-base-9B` |
-| Task model | Your trained LorikeetV1 Stage II checkpoint |
+| Task model | Your trained Lorikeet Stage II checkpoint |
 
 The default configuration is [lorikeet/configs/inference.json](lorikeet/configs/inference.json).
 Qwen and RADIO revisions match the original backbone snapshots. The FLUX entry
@@ -70,11 +70,11 @@ python infer.py \
 ```
 
 Checkpoints may be a tensor state dictionary, a `.safetensors` file, or a `.pt`
-dictionary containing `module` or `state_dict`. Trainable LorikeetV1 tensors
+dictionary containing `module` or `state_dict`. Trainable Lorikeet tensors
 must all be present. Frozen VAE and RADIO parameters may be omitted when the
 original official backbones are supplied. Missing buffers, incorrect shapes,
 and unexpected tensors are rejected. A backbone alone is not a trained
-LorikeetV1 checkpoint.
+Lorikeet checkpoint.
 
 A trusted DeepSpeed ZeRO-2 `mp_rank_00_model_states.pt` can be loaded directly
 with `--trust-checkpoint`; that option permits pickle metadata. To extract a
