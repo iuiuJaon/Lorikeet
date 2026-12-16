@@ -1,12 +1,25 @@
 # Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
 
+Junsong Zhang<sup>1</sup>, Ziyang Wang<sup>1</sup>, Chunyu Lin<sup>1</sup>, Lang Nie<sup>2</sup>, Zhijie Shen<sup>1</sup>,<br>
+Yinxi He<sup>1</sup>, Rongxin Xu<sup>3</sup>, Tao Hu<sup>3</sup>, Huaida Liu<sup>3</sup>, Kang Liao<sup>4</sup>
+
+<sup>1</sup> Beijing Jiaotong University &nbsp; · &nbsp; <sup>2</sup> Chongqing University of Posts and Telecommunications<br>
+<sup>3</sup> DJI &nbsp; · &nbsp; <sup>4</sup> Nanyang Technological University
+
 ![arXiv：即将发布](https://img.shields.io/badge/arXiv-Coming%20Soon-lightgrey?style=plastic)
 [![Project Page](https://img.shields.io/badge/Project-Page-brightgreen?style=plastic)](https://oceanwzy.github.io/Lorikeet/)
 
 ![](intro.png)
+
 Inference code for Lorikeet, covering all 14 panoramic task branches.
 The source preserves the Stage II model architecture, task prompts, input
 preprocessing, and output decoding used by the final inference pipeline.
+
+## Overview Video
+
+https://github.com/user-attachments/assets/cfebc30d-178a-48c5-88af-440ed7e63039
+
+[Watch in 1080p](https://oceanwzy.github.io/Lorikeet/assets/lorikeet-film.mp4) · [Browse video chapters](https://oceanwzy.github.io/Lorikeet/#film)
 
 ## Installation
 
@@ -73,3 +86,12 @@ python infer.py \
   --output outputs/erasure
 ```
 
+## BibTeX
+
+```bibtex
+@misc{zhang-lorikeet,
+  title  = {{Lorikeet}: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing},
+  author = {Junsong Zhang and Ziyang Wang and Chunyu Lin and Lang Nie and Zhijie Shen and Yinxi He and Rongxin Xu and Tao Hu and Huaida Liu and Kang Liao},
+  note   = {Publication details forthcoming}
+}
+```
