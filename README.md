@@ -1,4 +1,8 @@
 # Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
+
+![arXiv：即将发布](https://img.shields.io/badge/arXiv-Coming%20Soon-lightgrey?style=plastic)
+[![Project Page](https://img.shields.io/badge/Project-Page-brightgreen?style=plastic)](https://oceanwzy.github.io/Lorikeet/)
+
 ![](intro.png)
 Inference code for Lorikeet, covering all 14 panoramic task branches.
 The source preserves the Stage II model architecture, task prompts, input
