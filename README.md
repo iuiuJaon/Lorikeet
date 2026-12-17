@@ -1,7 +1,7 @@
 # Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
 
-Junsong Zhang<sup>1</sup>, Ziyang Wang<sup>1</sup>, Chunyu Lin<sup>1</sup>, Lang Nie<sup>2</sup>, Zhijie Shen<sup>1</sup>,<br>
-Yinxi He<sup>1</sup>, Rongxin Xu<sup>3</sup>, Tao Hu<sup>3</sup>, Huaida Liu<sup>3</sup>, Kang Liao<sup>4</sup>
+Junsong Zhang<sup>1</sup>, Ziyang Wang<sup>1</sup>, Zhijie Shen<sup>1</sup>, Yinxi He<sup>1</sup>, Chunyu Lin<sup>1</sup>,<br>
+Lang Nie<sup>2</sup>, Rongxin Xu<sup>3</sup>, Tao Hu<sup>3</sup>, Huaida Liu<sup>3</sup>, Kang Liao<sup>4</sup>
 
 <sup>1</sup> Beijing Jiaotong University &nbsp; · &nbsp; <sup>2</sup> Chongqing University of Posts and Telecommunications<br>
 <sup>3</sup> DJI &nbsp; · &nbsp; <sup>4</sup> Nanyang Technological University
@@ -90,9 +90,13 @@ python infer.py \
 ## BibTeX
 
 ```bibtex
-@misc{zhang-lorikeet,
-  title  = {{Lorikeet}: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing},
-  author = {Junsong Zhang and Ziyang Wang and Chunyu Lin and Lang Nie and Zhijie Shen and Yinxi He and Rongxin Xu and Tao Hu and Huaida Liu and Kang Liao},
-  note   = {Publication details forthcoming}
+@misc{zhang2026lorikeetunifiedmultimodalmodel,
+  title = {Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing},
+  author = {Junsong Zhang and Ziyang Wang and Zhijie Shen and Yinxi He and Chunyu Lin and Lang Nie and Rongxin Xu and Tao Hu and Huaida Liu and Kang Liao},
+  year = {2026},
+  eprint = {2612.26249},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.26249}
 }
 ```
