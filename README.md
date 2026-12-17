@@ -8,6 +8,7 @@ Yinxi He<sup>1</sup>, Rongxin Xu<sup>3</sup>, Tao Hu<sup>3</sup>, Huaida Liu<sup
 
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?style=plastic)](https://arxiv.org/abs/2612.26249)
 [![Project Page](https://img.shields.io/badge/Project-Page-brightgreen?style=plastic)](https://oceanwzy.github.io/Lorikeet/)
+[![Hugging Face Paper](https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=plastic)](https://huggingface.co/papers/2612.26249)
 
 ![](intro.png)
 
