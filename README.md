@@ -6,7 +6,7 @@ Yinxi He<sup>1</sup>, Rongxin Xu<sup>3</sup>, Tao Hu<sup>3</sup>, Huaida Liu<sup
 <sup>1</sup> Beijing Jiaotong University &nbsp; · &nbsp; <sup>2</sup> Chongqing University of Posts and Telecommunications<br>
 <sup>3</sup> DJI &nbsp; · &nbsp; <sup>4</sup> Nanyang Technological University
 
-[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-lightgrey?style=plastic)](https://arxiv.org/abs/2612.26249)
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?style=plastic)](https://arxiv.org/abs/2612.26249)
 [![Project Page](https://img.shields.io/badge/Project-Page-brightgreen?style=plastic)](https://oceanwzy.github.io/Lorikeet/)
 
 ![](intro.png)
